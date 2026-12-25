@@ -1,4 +1,4 @@
-# EventHive — Event Ticketing & Booking Database System
+# EventHive — Event Ticketing & Booking Database System 🔥
 
 ## Project Overview
 EventHive is a PostgreSQL relational database project designed for an event ticketing and booking management system.
